@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Messenger Exploration Dashboard</title>
+  <meta name="description" content="Dashboard quan sát dữ liệu Messenger webhook theo thời gian thực — checklist, capture viewer, connection status" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ── Header ─────────────────────────────────────────────────── -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-brand">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.53 3.14 7.42.16.15.26.36.27.58l.06 1.83a.93.93 0 001.3.82l2.04-.9c.17-.08.36-.09.54-.03.79.22 1.64.33 2.52.33 5.64 0 10-4.13 10-9.7S17.64 2 12 2z" fill="#0866FF"/>
+            <path d="M5.69 14.77l2.94-4.66a1.5 1.5 0 012.08-.4l2.34 1.75a.6.6 0 00.72 0l3.16-2.4c.42-.32.97.19.69.64l-2.94 4.65a1.5 1.5 0 01-2.08.41l-2.34-1.75a.6.6 0 00-.72 0l-3.16 2.4c-.42.32-.97-.19-.69-.64z" fill="white"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">Messenger Exploration</h1>
+          <p class="brand-sub">Data Discovery Dashboard</p>
+        </div>
+      </div>
+      <div class="header-meta">
+        <div class="live-badge" id="live-badge">
+          <span class="live-dot"></span>
+          <span>LIVE</span>
+        </div>
+        <div class="uptime-display" id="uptime-display">—</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- ── Connection Status ──────────────────────────────────────── -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          Trạng thái kết nối
+        </h2>
+        <button class="btn-icon" id="btn-refresh-status" title="Refresh">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/></svg>
+        </button>
+      </div>
+      <div class="status-grid" id="status-grid">
+        <div class="status-card skeleton"></div>
+        <div class="status-card skeleton"></div>
+        <div class="status-card skeleton"></div>
+        <div class="status-card skeleton"></div>
+      </div>
+    </section>
+
+    <!-- ── Checklist ──────────────────────────────────────────────── -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+          Exploration Checklist
+        </h2>
+        <div class="checklist-summary" id="checklist-summary">—</div>
+      </div>
+
+      <div class="checklist-groups" id="checklist-groups">
+        <div class="checklist-group-placeholder">
+          <div class="skeleton" style="height:180px;border-radius:12px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Capture Viewer ─────────────────────────────────────────── -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          Live Capture Viewer
+        </h2>
+        <div class="capture-controls">
+          <span class="capture-count" id="capture-count">— records</span>
+          <button class="btn-icon" id="btn-refresh-captures" title="Refresh">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="capture-layout">
+        <!-- List panel -->
+        <div class="capture-list-panel">
+          <div class="capture-empty" id="capture-empty">
+            <div class="empty-icon">📭</div>
+            <p>Chưa có capture nào</p>
+            <p class="empty-sub">Gửi tin nhắn vào Page để bắt đầu</p>
+          </div>
+          <ul class="capture-list" id="capture-list"></ul>
+        </div>
+        <!-- Detail panel -->
+        <div class="capture-detail-panel" id="capture-detail-panel">
+          <div class="detail-placeholder">
+            <div class="detail-placeholder-icon">🔍</div>
+            <p>Chọn một record để xem payload</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Toast ──────────────────────────────────────────────────── -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

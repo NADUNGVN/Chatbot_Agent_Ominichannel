@@ -1,0 +1,7 @@
+services:
+  website:
+    image: nginx:alpine
+    container_name: website-example
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3001:80"

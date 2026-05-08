@@ -1,0 +1,47 @@
+{
+  "processedAt": "2026-05-08T06:51:34.351137Z",
+  "totalImages": 1,
+  "outputDir": "/home/arar/Dung/The_Personal_project_ubuntu/doc_and_tool/tool/messenger_chatbot/exploration/data/images_upscaled",
+  "results": [
+    {
+      "source": "80706982.jpg",
+      "original": {
+        "width": 946,
+        "height": 2048,
+        "sizeKB": 131.4,
+        "sharpnessScore": 596.33
+      },
+      "variants": [
+        {
+          "name": "denoise_sharpen",
+          "file": "80706982_v1_sharpen.jpg",
+          "width": 946,
+          "height": 2048,
+          "sizeKB": 324.7,
+          "sharpnessScore": 3042.83,
+          "sharpnessGain": 2446.49
+        },
+        {
+          "name": "lanczos_2x",
+          "file": "80706982_v2_lanczos2x.jpg",
+          "width": 1892,
+          "height": 4096,
+          "sizeKB": 601.8,
+          "sharpnessScore": 123.87,
+          "sharpnessGain": -472.46
+        },
+        {
+          "name": "cubic_2x_sharp",
+          "file": "80706982_v3_cubic2x_sharp.jpg",
+          "width": 1892,
+          "height": 4096,
+          "sizeKB": 561.7,
+          "sharpnessScore": 152.13,
+          "sharpnessGain": -444.2
+        }
+      ],
+      "bestVariant": "denoise_sharpen",
+      "bestFile": "80706982_v1_sharpen.jpg"
+    }
+  ]
+}

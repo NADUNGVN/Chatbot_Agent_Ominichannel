@@ -1,0 +1,30 @@
+{
+  "fetchedAt": "2026-05-08T04:10:52.913Z",
+  "pageId": "1087437621114232",
+  "graphApiVersion": "v25.0",
+  "totalImages": 1,
+  "downloaded": 1,
+  "failed": 0,
+  "images": [
+    {
+      "messageId": "m_3Sxm2BXTCOE7Z5PXf6ZxNlLV1fLLVhya8Ez1QDKJb91Q186V0AFjHgYb8OMAY-aXrVVG3eMDGIMcMJpcc1ukiw",
+      "attachmentId": "1542726180706982",
+      "mimeType": "image/jpeg",
+      "name": "image-1542726180706982",
+      "size": 134620,
+      "width": 946,
+      "height": 2048,
+      "url": "https://scontent.fsgn2-9.fna.fbcdn.net/v/t1.15752-9/686233195_1542726184040315_4972860384705887348_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=iNTi7RKfMIEQ7kNvwEpmJAc&_nc_oc=AdpM2c8O_raIXvtbcm-5yf1quE1z0l5qw7SESf75zfrGuC5tdcYw7_AThIdCNbqpIpA-waG0z0iCul5crpgXcsiY&_nc_zt=23&_nc_ht=scontent.fsgn2-9.fna&edm=AB0BvfgEAAAA&_nc_tpa=Q5bMBQEWHjJMNjkl1_T8zqRFlfwI7egEo4oxPnS_CyOVjh6kVrQWtvSw2VQTTnp-bL4B4K1j6JxuY7GS4g&oh=03_Q7cD5QGgBTfd4bxmDhvIgsoywKr5WZA6iwamRkWoi7mmkfWlmA&oe=6A24DD54",
+      "previewUrl": "https://scontent.fsgn2-9.fna.fbcdn.net/v/t1.15752-9/686233195_1542726184040315_4972860384705887348_n.jpg?stp=dst-jpg_p280x280_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=iNTi7RKfMIEQ7kNvwEpmJAc&_nc_oc=AdpM2c8O_raIXvtbcm-5yf1quE1z0l5qw7SESf75zfrGuC5tdcYw7_AThIdCNbqpIpA-waG0z0iCul5crpgXcsiY&_nc_zt=23&_nc_ht=scontent.fsgn2-9.fna&edm=AB0BvfgEAAAA&_nc_tpa=Q5bMBQGipiTBEd8NXvBnUjKFnpeEdXuF7Z8ADX2I7hyDLlilTYmJhWm7efoKp2AjIZ2LoVn0-p3pynZHIw&oh=03_Q7cD5QHc1T-zlcMXZPu2NzBH9osQuuaMw0jiRNar8MnhdVZEQA&oe=6A24DD54",
+      "renderAsSticker": false,
+      "from": "Nguyễn Dũng",
+      "fromId": "24552575304440512",
+      "createdTime": "2026-05-08T03:07:13+0000",
+      "downloaded": true,
+      "localFile": "80706982.jpg",
+      "localPreview": "80706982_preview.jpg",
+      "downloadedAt": "2026-05-08T04:10:52.912Z",
+      "downloadedSizeBytes": 134556
+    }
+  ]
+}

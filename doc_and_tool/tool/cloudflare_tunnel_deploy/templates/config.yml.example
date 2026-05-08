@@ -1,0 +1,20 @@
+# Một tunnel có thể route nhiều website.
+# Dùng mẫu này khi bạn muốn quản lý ingress rules bằng file.
+
+tunnel: 11111111-2222-3333-4444-555555555555
+credentials-file: /etc/cloudflared/11111111-2222-3333-4444-555555555555.json
+
+originRequest:
+  connectTimeout: 30s
+
+ingress:
+  - hostname: blog.example.com
+    service: http://127.0.0.1:3001
+
+  - hostname: docs.example.com
+    service: http://127.0.0.1:3002
+
+  - hostname: "*.preview.example.com"
+    service: http://127.0.0.1:4000
+
+  - service: http_status:404
